@@ -27,8 +27,15 @@ I enjoy working at the intersection of **Technology, Data, and Business** — tr
 
 ## 📚 Research & Publications
 
-- 📄 **Research Paper Published – GAEE India 2026**
-  - *"How RBI Policy Rate Changes Affect NBFC Lending Behavior (2018–2024)"*
+- 📄 Impact of RBI Policy Rate Changes on NBFC Lending Behaviour, 2018-2024 | Selected for publication, GAEE India Chapter 
+2026 Journal. Lagged OLS on ~120 quarterly observations across 5 NBFCs; strongest negative association at a two-quarter lag 
+(Wald F = 7.762, p = 0.006). 
+
+● From Prediction to Prescription: An Explainable AI-Driven Framework for Retail Demand Forecasting and Cost-Aware Inventory 
+Decision-Making | Abstract accepted, GLOGIFT 2027 
+
+● Beyond Compliance: Corporate Accountability and Customer Data Protection in Third-Party AI and Fintech Partnerships in Indian 
+Banking | Abstract accepted, GLOGIFT 2027
 - 📝 Abstract Selected – FINCON 2025, Cybersecurity Research.
 - 🔍 Exploring research across Finance, Economics, Technology, Psychology, and Data Science.
 
