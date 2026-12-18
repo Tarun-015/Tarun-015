@@ -40,21 +40,6 @@ I enjoy working at the intersection of **Technology, Data, and Business**: turni
 
 ---
 
-## 🚀 Featured Projects
-
-| | Project | What it does |
-|---|---|---|
-| 🛡️ | [**SIF-Precursor-Intelligence**](https://github.com/Tarun-015/SIF-Precursor-Intelligence) | NLP engine that spots serious-injury precursors in industrial safety reports and links them to equipment telemetry (FastAPI + React). |
-| 😴 | [**SleepSense**](https://github.com/Tarun-015/SleepSense) | Classifies sleep stages from raw EEG signals with signal-processing features and ML, served in a Streamlit app. |
-| 📈 | [**BTC-ATM-Short-Straddle**](https://github.com/Tarun-015/BTC-ATM-Short-Straddle) | Automated BTC options strategy on Bybit Testnet with NautilusTrader, risk management and a live dashboard. |
-| 🧪 | [**ABlytics**](https://github.com/Tarun-015/ABlytics) | A/B-testing platform: GA4 data, significance tests, power analysis and ship/no-ship verdicts. |
-| 🎙️ | [**AI-Voice-Room**](https://github.com/Tarun-015/AI-Voice-Room) | Real-time multi-user voice room with two LLM agents (LiveKit, Deepgram, Gemini, ElevenLabs). |
-| 🏦 | [**NBFC Monetary Policy Study**](https://github.com/Tarun-015/monetary-policy-nbfc-transmission-india) | Econometric research on how RBI rate changes pass through to NBFC lending. |
-
-🔥 Also coding daily in my [**365 Days of Coding**](https://github.com/Tarun-015/365_days_coding) challenge: Python, Java and now Rust.
-
----
-
 ## 💻 Tech Stack & Technical Skills
 
 ### 👨‍💻 Programming Languages
